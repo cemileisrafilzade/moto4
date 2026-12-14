@@ -1,6 +1,6 @@
-export const carPictures = [
-  require("./carDetail/car_main.jpg"),
-  require("./carDetail/car2.jpg"),
-  require("./carDetail/car3.jpg"),
-  require("./carDetail/car4.jpg"),
-];
+import carMain from "./carDetail/car_main.jpg";
+import car2 from "./carDetail/car2.jpg";
+import car3 from "./carDetail/car3.jpg";
+import car4 from "./carDetail/car4.jpg";
+
+export const carPictures = [carMain, car2, car3, car4];
