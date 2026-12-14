@@ -2,8 +2,6 @@ import { useState } from "react";
 
 import "../../../sass/components/_reviews.scss";
 
-import "swiper/css";
-import "swiper/css/navigation";
 
 import ArrowForwardIosIcon from "@mui/icons-material/ArrowForwardIos";
 import ArrowBackIosIcon from "@mui/icons-material/ArrowBackIos";
